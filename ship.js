@@ -7,7 +7,8 @@ class Ship {
 
   hit() {
     this.hitTimes += 1;
-    console.log("Increased hitTimes");
+    this.isSunk();
+    // console.log(`Current hitTimes ${this.hitTimes}`);
   }
 
   isSunk() {
